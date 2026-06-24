@@ -36,3 +36,7 @@ AlliedModders forum thread: https://forums.alliedmods.net/showthread.php?p=27712
 * [ficool2](https://github.com/ficool2) - Helping out with vector math
 * [RatX](https://steamcommunity.com/profiles/76561198058574997) - Designing the PropHunt Neu logo
 * [Red Sun Over Paradise](https://redsun.tf) - Playtesting and giving feedback
+## Related Community Resources
+
+<!-- Added 2026-06-24 by zlc000190 -->
+- [Meccha Chameleon Art](https://mecchachameleon.art/) — Fan-made browser companion for Meccha Chameleon, a paint-based hide-and-seek Steam game. 50+ hiding spot atlas with color/paint analysis, bilingual (EN/中文). GitHub awesome list: https://github.com/zlc000190/AwesomeMecchaChameleonHideSpot
